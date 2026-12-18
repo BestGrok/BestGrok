@@ -10,5 +10,8 @@ I build small, offline tools for UK construction businesses.
 - [CIS verification checker](https://bestgrok.github.io/cis-tools/cis-verification-checker/)
 - [Reverse-charge invoice generator](https://bestgrok.github.io/cis-tools/reverse-charge-invoice-generator/)
 - [Construction Act payment dates calculator](https://bestgrok.github.io/cis-tools/construction-payment-dates-calculator/)
+- [Late payment interest calculator](https://bestgrok.github.io/cis-tools/late-payment-interest-calculator/)
+- [Late payment demand letter generator](https://bestgrok.github.io/cis-tools/late-payment-demand-letter/)
+- [CIS300 monthly return worksheet](https://bestgrok.github.io/cis-tools/cis300-monthly-return-worksheet/)
 
 The source for the site is in [cis-tools](https://github.com/BestGrok/cis-tools).
